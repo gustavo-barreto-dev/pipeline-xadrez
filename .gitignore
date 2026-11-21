@@ -1,0 +1,65 @@
+# ==========================================================
+# Segredos: NUNCA vão pro GitHub
+# ==========================================================
+.env
+.env.*
+!.env.example
+
+# ==========================================================
+# Ambiente virtual do Python
+# ==========================================================
+.venv/
+venv/
+env/
+
+# ==========================================================
+# Arquivos gerados pelo Python
+# ==========================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testes e ferramentas de qualidade
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# ==========================================================
+# Dados baixados e gerados (ficam no R2, não no Git)
+# ==========================================================
+data/
+*.parquet
+*.zip
+
+# ==========================================================
+# Ferramentas que entram nos próximos módulos
+# ==========================================================
+# Airflow (módulo 5)
+logs/
+airflow.db
+
+# dbt (módulo 8)
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Spark (módulo 10)
+spark-warehouse/
+metastore_db/
+derby.log
+
+# ==========================================================
+# Editor e sistema operacional
+# ==========================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
