@@ -96,4 +96,4 @@ Em construção. As instruções entram aqui quando o primeiro pipeline estiver 
 
 ## Autor
 
-**Gustavo Barreto** · [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL)
+**Gustavo Barreto** · [LinkedIn](https://www.linkedin.com/in/gustavo-barreto-dev/)
