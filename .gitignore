@@ -37,6 +37,8 @@ htmlcov/
 data/
 *.parquet
 *.zip
+*.zst
+*.pgn
 
 # ==========================================================
 # Ferramentas que entram nos próximos módulos
